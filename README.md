@@ -11,7 +11,7 @@
 使用 Go 语言重写，单二进制部署，零依赖，极致性能。
 专为 ARM64 嵌入式设备（如 OpenWrt 软路由、树莓派）优化，同时也完美支持 PC 和服务器。
 
-### 🌐 在线体验
+### 🌐 在线体验 ( 仅开启了P2P传输选项 ) 
 **[https://file-rocket.top/](https://file-rocket.top/)** - 立即体验，无需安装（仅作演示 推荐个人部署）  
 
 **[https://file-rocket.tech/](https://file-rocket.tech/)** - 备用地址，速度更快（仅作演示 推荐个人部署）  
